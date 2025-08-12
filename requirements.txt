@@ -1,0 +1,14 @@
+langchain
+langgraph
+langchain-community
+langchain-core
+pygraphviz
+python-dotenv
+langchain-groq
+langchain-openai
+arxiv
+wikipedia
+python-dotenv
+typing_extensions
+ipykernel
+faiss-cpu
